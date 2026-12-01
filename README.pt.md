@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-docx-redline-hero-en-dark.webp">
-  <img src="docs/assets/dsh-docx-redline-hero-en-light.webp" width="100%" alt="dsh-docx-redline: SHA-256 por parte, 13 contagens de estrutura e um redline em nível de parágrafo, tudo local">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-docx-redline/main/docs/assets/dsh-docx-redline-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-docx-redline/main/docs/assets/dsh-docx-redline-hero-en-light.webp" width="100%" alt="dsh-docx-redline: SHA-256 por parte, 13 contagens de estrutura e um redline em nível de parágrafo, tudo local">
 </picture>
 
 # dsh-docx-redline
@@ -45,8 +45,8 @@ O `dsh-docx-redline` lê um `.docx` local (um pacote ZIP OOXML) e devolve SHA-25
 - **Não adequado para**: produzir controle de alterações ou aceitar/rejeitar revisões (este pacote não escreve tracked changes); PDFs escaneados ou imagens; documentos criptografados; `.doc` (binário 97-2003).
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-docx-redline-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-docx-redline-flow-v5-light.svg" width="100%" alt="dsh-docx-redline estrutura: um DOCX local passa pelo portão de caminhos e pelos limites ZIP; doc_inspect devolve SHA-256 por parte e 13 contagens; doc_roundtrip compara as mesmas partes e chega a zero_diff">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-docx-redline/main/docs/assets/dsh-docx-redline-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-docx-redline/main/docs/assets/dsh-docx-redline-flow-v5-light.svg" width="100%" alt="dsh-docx-redline estrutura: um DOCX local passa pelo portão de caminhos e pelos limites ZIP; doc_inspect devolve SHA-256 por parte e 13 contagens; doc_roundtrip compara as mesmas partes e chega a zero_diff">
 </picture>
 
 ## Instalação em três passos
@@ -151,11 +151,11 @@ Você também pode executar por conta própria (execução real; a captura vem d
 pnpm build && node samples/quickstart/run.mjs
 ```
 
-![Execução real do quickstart do dsh-docx-redline](docs/assets/quickstart.png)
+![Execução real do quickstart do dsh-docx-redline](https://raw.githubusercontent.com/PerryLink/dsh-docx-redline/main/docs/assets/quickstart.png)
 
 *Comando real `node samples/quickstart/run.mjs` nos dois DOCX sintéticos incluídos: 6 chamadas de ferramenta. A imagem é um render 1:1 de `samples/quickstart/expected/console.txt`; nada foi redigitado.*
 
-![Execução real do quickstart do dsh-docx-redline](docs/assets/dsh-docx-redline-demo.gif)
+![Execução real do quickstart do dsh-docx-redline](https://raw.githubusercontent.com/PerryLink/dsh-docx-redline/main/docs/assets/dsh-docx-redline-demo.gif)
 
 *A versão animada da mesma execução.*
 

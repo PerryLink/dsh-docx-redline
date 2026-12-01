@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-docx-redline-hero-en-dark.webp">
-  <img src="docs/assets/dsh-docx-redline-hero-en-light.webp" width="100%" alt="dsh-docx-redline: हिस्सा-दर-हिस्सा SHA-256, 13 संरचना गणनाएँ और पैराग्राफ़-स्तरीय रेडलाइन, पूरी तरह स्थानीय">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-docx-redline/main/docs/assets/dsh-docx-redline-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-docx-redline/main/docs/assets/dsh-docx-redline-hero-en-light.webp" width="100%" alt="dsh-docx-redline: हिस्सा-दर-हिस्सा SHA-256, 13 संरचना गणनाएँ और पैराग्राफ़-स्तरीय रेडलाइन, पूरी तरह स्थानीय">
 </picture>
 
 # dsh-docx-redline
@@ -45,8 +45,8 @@ dsh plugin --profile <profile> add dsh-docx-redline
 - **किसके लिए नहीं**: ट्रैक्ड चेंज बनाना या संशोधन स्वीकार/अस्वीकार करना (यह पैकेज tracked changes नहीं लिखता); स्कैन किए PDF या चित्र; एन्क्रिप्टेड दस्तावेज़; `.doc` (97-2003 बाइनरी)।
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-docx-redline-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-docx-redline-flow-v5-light.svg" width="100%" alt="dsh-docx-redline संरचना: स्थानीय DOCX पाथ गेट और ZIP सीमाओं से गुज़रता है; doc_inspect हिस्सा-दर-हिस्सा SHA-256 और 13 गणनाएँ लौटाता है; doc_roundtrip वही हिस्से तुलना कर zero_diff पर पहुँचता है">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-docx-redline/main/docs/assets/dsh-docx-redline-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-docx-redline/main/docs/assets/dsh-docx-redline-flow-v5-light.svg" width="100%" alt="dsh-docx-redline संरचना: स्थानीय DOCX पाथ गेट और ZIP सीमाओं से गुज़रता है; doc_inspect हिस्सा-दर-हिस्सा SHA-256 और 13 गणनाएँ लौटाता है; doc_roundtrip वही हिस्से तुलना कर zero_diff पर पहुँचता है">
 </picture>
 
 ## तीन चरणों में शुरुआत
@@ -151,11 +151,11 @@ dsh plugin --profile <profile> add dsh-docx-redline
 pnpm build && node samples/quickstart/run.mjs
 ```
 
-![dsh-docx-redline quickstart का वास्तविक टर्मिनल रन](docs/assets/quickstart.png)
+![dsh-docx-redline quickstart का वास्तविक टर्मिनल रन](https://raw.githubusercontent.com/PerryLink/dsh-docx-redline/main/docs/assets/quickstart.png)
 
 *वास्तविक कमांड `node samples/quickstart/run.mjs` साथ भेजे गए दो सिंथेटिक DOCX पर: 6 टूल कॉल। चित्र `samples/quickstart/expected/console.txt` का 1:1 रेंडर है; कुछ भी दोबारा टाइप नहीं किया गया।*
 
-![dsh-docx-redline quickstart का वास्तविक टर्मिनल रन](docs/assets/dsh-docx-redline-demo.gif)
+![dsh-docx-redline quickstart का वास्तविक टर्मिनल रन](https://raw.githubusercontent.com/PerryLink/dsh-docx-redline/main/docs/assets/dsh-docx-redline-demo.gif)
 
 *उसी असली रन का एनिमेटेड संस्करण।*
 

@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-docx-redline-hero-zh-dark.webp">
-  <img src="docs/assets/dsh-docx-redline-hero-zh-light.webp" width="100%" alt="dsh-docx-redline：本地 DOCX 逐部件 SHA-256、13 项结构计数与逐段差异">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-docx-redline/main/docs/assets/dsh-docx-redline-hero-zh-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-docx-redline/main/docs/assets/dsh-docx-redline-hero-zh-light.webp" width="100%" alt="dsh-docx-redline：本地 DOCX 逐部件 SHA-256、13 项结构计数与逐段差异">
 </picture>
 
 # dsh-docx-redline
@@ -47,8 +47,8 @@ dsh plugin --profile <profile> add dsh-docx-redline
 - **不适合**：需要写「修订痕迹」或接受/拒绝修订的场景（本包不写 tracked changes）；扫描件 PDF、图片；加密文档；`.doc`（97-2003 二进制）。
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-docx-redline-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-docx-redline-flow-v5-light.svg" width="100%" alt="dsh-docx-redline 结构图：本地 DOCX 过路径门与 ZIP 上限，doc_inspect 取逐部件 SHA-256 与 13 项计数；doc_roundtrip 写副本后逐部件对照，判出 zero_diff">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-docx-redline/main/docs/assets/dsh-docx-redline-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-docx-redline/main/docs/assets/dsh-docx-redline-flow-v5-light.svg" width="100%" alt="dsh-docx-redline 结构图：本地 DOCX 过路径门与 ZIP 上限，doc_inspect 取逐部件 SHA-256 与 13 项计数；doc_roundtrip 写副本后逐部件对照，判出 zero_diff">
 </picture>
 
 ## 三步上手
@@ -154,11 +154,11 @@ dsh plugin --profile <profile> add dsh-docx-redline
 pnpm build && node samples/quickstart/run.mjs
 ```
 
-![dsh-docx-redline quickstart 真实运行输出](docs/assets/quickstart.png)
+![dsh-docx-redline quickstart 真实运行输出](https://raw.githubusercontent.com/PerryLink/dsh-docx-redline/main/docs/assets/quickstart.png)
 
 *真实命令 `node samples/quickstart/run.mjs` 在随包两份合成 DOCX 上完成 6 次工具调用；截图是 `samples/quickstart/expected/console.txt` 的 1:1 渲染，未重打。*
 
-![dsh-docx-redline quickstart 真实运行输出](docs/assets/dsh-docx-redline-demo.gif)
+![dsh-docx-redline quickstart 真实运行输出](https://raw.githubusercontent.com/PerryLink/dsh-docx-redline/main/docs/assets/dsh-docx-redline-demo.gif)
 
 *同一段真实运行的动图版本。*
 
