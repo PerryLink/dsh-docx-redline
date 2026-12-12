@@ -7,13 +7,13 @@
 
 # dsh-docx-redline
 
-当前版本 `0.2.4`。
+当前版本 `0.2.5`。
 
 **核对 Word 文档结构、验证逐部件一致往返，并把两版正文改动逐段比出来——全程本地，不联网。**
 
 面向 DeepSeek Harness 的 DOCX 结构检查与文本级比对插件：读本地 `.docx` 的 OOXML 包，返回逐部件 SHA-256 与 13 项结构计数，并在需要时做往返校验、修订统计、关系检查与单 run 文本替换。
 
-最近一次核验：DeepSeek Harness `dsh-v0.3.0-alpha.1`（2026-12-12）。
+最近一次核验：DeepSeek Harness `dsh-v0.3.0-rc.1`（2026-12-12）。
 
 [安装](#三步上手) · [配置](#配置) · [FAQ](#faq) · [简体中文](README.md) · [English](README.en.md) · [Español](README.es.md) · [Português](README.pt.md) · [हिन्दी](README.hi.md)
 
