@@ -7,7 +7,7 @@
 
 # dsh-docx-redline
 
-Current version `0.2.5`.
+Current version `0.2.6`.
 
 **Inspect DOCX structure, verify a part-wise identical roundtrip, and diff two versions paragraph by paragraph — entirely local, no network.**
 
@@ -15,7 +15,7 @@ A DOCX structure-inspection and text-diff plugin for DeepSeek Harness: it reads 
 
 Last verified on DeepSeek Harness `dsh-v0.3.0-rc.1` (2026-12-12).
 
-[Install](#three-step-setup) · [Configuration](#configuration) · [FAQ](#faq) · [简体中文](README.md) · [English](README.en.md) · [Español](README.es.md) · [Português](README.pt.md) · [हिन्दी](README.hi.md)
+[Install](#three-step-setup) · [Configuration](#configuration) · [FAQ](#faq) · [简体中文](README.md) · [English](README-en.md) · [Español](README-es.md) · [Português](README-pt.md) · [हिन्दी](README-hi.md)
 
 [![License](https://img.shields.io/badge/license-Apache--2.0-3366CC?style=flat-square&labelColor=2B3245)](LICENSE)
 [![DSH](https://img.shields.io/badge/DSH-%E2%89%A50.2.1%20%3C0.4.0-4B67B4?style=flat-square&labelColor=2B3245)](#compatibility)
