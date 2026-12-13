@@ -1,13 +1,12 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-docx-redline/main/docs/assets/dsh-docx-redline-hero-en-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-docx-redline/main/docs/assets/dsh-docx-redline-hero-en-light.webp" width="100%" alt="dsh-docx-redline: SHA-256 por parte, 13 recuentos de estructura y un redline a nivel de párrafo, todo local">
-</picture>
+<img src="https://raw.githubusercontent.com/PerryLink/dsh-docx-redline/main/docs/assets/dsh-docx-redline-tool-card-2026-12-13.png" width="100%" alt="Tarjeta real del resultado de dsh-docx-redline: la llamada doc_inspect expandida en la interfaz web de DeepSeek Harness, con sus argumentos de entrada y la salida real">
+
+<sub>Captura real (2026-12-13, DSH <code>dsh-v0.3.0-rc.1</code>): representación de la interfaz web del resultado de <code>doc_inspect</code> — la ruta absoluta de <code>samples/quickstart/input/contract-v1.docx</code> como entrada y el resumen real de la estructura del paquete como salida (<code>(3760 B): p=11 tbl=1 hdr=1 ftr=1 fields=1</code>); en el mismo turno también se hizo una segunda llamada real a <code>doc_inspect</code> (contract-v2.docx, 3904 B, 12 párrafos), <code>doc_change_summary</code> (3 revisiones: 2 inserciones / 1 eliminación) y <code>redline_diff</code> (diferencia de párrafos +2 / -1). La sesión es un fixture construido a partir de la salida real de la herramienta y cargado por el host, no un mockup.</sub>
 
 # dsh-docx-redline
 
-Versión actual `0.2.8`.
+Versión actual `0.2.9`.
 
 **Inspecciona la estructura de un DOCX, verifica un roundtrip idéntico parte por parte y compara dos versiones párrafo a párrafo — todo local, sin red.**
 
@@ -331,6 +330,8 @@ node samples/quickstart/run.mjs
 | `samples/quickstart/` | Contrato sintético v1/v2, script de ejecución y salida de referencia |
 | `scripts/` | lint, aceptación, gate, comprobación de pack, generación de muestras e imágenes |
 | `docs/assets/` | WebP del hero, SVG de estructura y capturas reales |
+
+El hero del README es ahora una **captura real de la tarjeta de resultado de la herramienta**, `docs/assets/dsh-docx-redline-tool-card-2026-12-13.png`: la salida real de la herramienta sobre la muestra incluida en `samples/quickstart` se convirtió con `make-session.mjs` en una sesión fixture v4 validada por el host, la renderizó la interfaz web de DSH v0.3.0-rc.1 en un `DSH_HOME` aislado y se capturó con Playwright (2026-12-13; tubería de captura: [`00-live/fleet-2026-12-13/assets/toolview-capture/README.md`](https://github.com/PerryLink/deepseek-community-hub/blob/main/00-live/fleet-2026-12-13/assets/toolview-capture/README.md)). Los banners hero antiguos generados, el diagrama de flujo y las imágenes de demostración permanecen en `docs/assets/` para enlaces externos.
 
 El hero y el diagrama de estructura los genera [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) (Python + Pillow para el hero WebP, SVG escrito a mano para el diagrama) y se pueden volver a ejecutar; `quickstart.png` es un render 1:1 de `samples/quickstart/expected/console.txt`.
 

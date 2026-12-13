@@ -1,6 +1,6 @@
 {
   "name": "dsh-docx-redline",
-  "version": "0.2.8",
+  "version": "0.2.9",
   "description": "DOCX structure inspection, byte-exact roundtrip and limited exact-run text replace.",
   "type": "module",
   "main": "./lib/plugin/index.js",

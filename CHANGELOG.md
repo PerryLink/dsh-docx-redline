@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+## [0.2.9] - 2026-12-13
+
+### Changed
+
+- Docs: the five-language README hero is now a **real tool-result-card screenshot** instead of an illustrative banner — `docs/assets/dsh-docx-redline-tool-card-2026-12-13.png`, captured with Playwright from the live DeepSeek Harness `dsh-v0.3.0-rc.1` Web UI rendering a fixture session whose tool results are this plugin's genuine `doc_inspect` / `doc_change_summary` / `redline_diff` output on the two shipped synthetic DOCX samples (v1: 3760 B, 9 parts, 11 paragraphs; v2: 3904 B, 12 paragraphs; 3 tracked revisions: 2 insertions / 1 deletion; paragraph diff +2 / -1). `capture.json` (new) and `screenshots.json` record the capture as `real: true` together with the session fixture, generation command, selectors, assertions and sha256. README version lines synced to 0.2.9. Generated banner/flow/demo images stay in docs/assets. No code/API change.
+
 ### Fixed
 
 - Docs: the five README version lines now match `package.json` (0.2.8). The Chinese and English READMEs still declared 0.2.7 and the Spanish, Portuguese and Hindi READMEs carried no version line. No code/API change.

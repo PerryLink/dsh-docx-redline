@@ -1,0 +1,59 @@
+{
+  "schema": "dsh-capture/v1",
+  "repository": "dsh-docx-redline",
+  "storyboard": [
+    "$ node samples/quickstart/run.mjs",
+    "$ pnpm test"
+  ],
+  "commands": [
+    "node samples/quickstart/run.mjs",
+    "pnpm test"
+  ],
+  "renderer": "scripts/gen-readme-assets.py + fixtures-p/scripts/capture-real-v4.mjs",
+  "size": {
+    "hero": "1280x720",
+    "gif": "960x540",
+    "gifSeconds": 4
+  },
+  "illustrative": true,
+  "illustrativeNote": "Images under docs/assets labelled illustrative are mockups rendered from real command output. The hero image is now a REAL tool-result-card screenshot captured by the toolview pipeline (00-live/fleet-2026-12-13/assets/toolview-capture/README.md): a fixture session built from the tool's real output, rendered by the live DSH v0.3.0-rc.1 Web UI and captured with Playwright.",
+  "realCaptures": [
+    {
+      "path": "docs/assets/dsh-docx-redline-tool-card-2026-12-13.png",
+      "kind": "tool-result-card",
+      "real": true,
+      "illustrative": false,
+      "dsh_version": "dsh-v0.3.0-rc.1",
+      "captured_at": "2026-12-13T13:24:22.088Z",
+      "viewport": "1440x900",
+      "browser": "Chromium headless 149.0.7827.55 via Playwright 1.61.1 (--no-sandbox)",
+      "session_id": "toolview-docx-redline-20261213",
+      "session_fixture": "00-live/fleet-2026-12-13/assets/toolview-capture/fixtures-p/toolview-docx-redline-20261213/session.v4.jsonl",
+      "tool": "doc_inspect",
+      "spec_fixture": "00-live/fleet-2026-12-13/assets/toolview-capture/fixtures-p/spec-dsh-docx-redline.json",
+      "session_builder": "make-session.mjs (validate via shipped v4 reader restoreReleasedV4Artifact, then write session.v4.jsonl under an isolated DSH_HOME)",
+      "generation_command": "DSH_HOME=<isolated> dsh web --no-open --port <p>  # then node fixtures-p/scripts/capture-real-v4.mjs <token-url-file> toolview-docx-redline-20261213 doc_inspect docs/assets/dsh-docx-redline-tool-card-2026-12-13.png capture-facts.json",
+      "pipeline_doc": "00-live/fleet-2026-12-13/assets/toolview-capture/README.md",
+      "selectors": {
+        "tool_card": "[data-tool=\"doc_inspect\"]",
+        "card_state_ok": "[data-tool=\"doc_inspect\"][data-state=\"ok\"]",
+        "expand_turn_process": "button[data-turn-process]",
+        "expand_tool_group": "button[data-process-activity]",
+        "expand_card": "[data-tool=\"doc_inspect\"] [data-disclosure-row]"
+      },
+      "assertions": [
+        "the fixture session declares 4 real tool calls (doc_inspect on contract-v1.docx → doc_inspect on contract-v2.docx → doc_change_summary → redline_diff); the capture expands the first [data-tool=\"doc_inspect\"] card",
+        "card data-state == \"ok\"; the turn activity group is expanded (host classifies doc_inspect as \"search\": \"已搜索代码并调用工具\")",
+        "card innerText contains \"doc_inspect\", the absolute samples/quickstart/input/contract-v1.docx path and entity_id \"ENT-DEMO\"",
+        "output section is the tool's real render() text: \"inspected <doc_id> (3760 B): p=11 tbl=1 hdr=1 ftr=1 fields=1\"",
+        "the same fixture session contains the real outputs \"3904 B\", \"revisions 3 (ins 2 / del 1)\" and \"diff +2 -1\"",
+        "zero page errors; viewport 1440x900; PNG ≤ 400 KB"
+      ],
+      "image_sha256": "c11807fd293ca5794ead838bd3447beeb1b89b85370840cef1a51c4b6074972a",
+      "image_bytes": 112753,
+      "alt": "dsh-docx-redline real tool-result card: the doc_inspect call expanded in the DeepSeek Harness Web UI, showing its input arguments and the tool's real output",
+      "caption": "Real screenshot: the DSH v0.3.0-rc.1 Web UI rendering the doc_inspect tool result from a fixture session built with the plugin's real outputs — doc_inspect on samples/quickstart/input/contract-v1.docx (3760 B, 11 paragraphs, 1 table, 1 header, 1 footer, 1 field), then doc_inspect on contract-v2.docx (3904 B, 12 paragraphs), doc_change_summary (3 tracked revisions: 2 insertions / 1 deletion) and redline_diff (+2 / -1 paragraphs). Not a mockup."
+    }
+  ],
+  "heroRealCapture": "docs/assets/dsh-docx-redline-tool-card-2026-12-13.png"
+}

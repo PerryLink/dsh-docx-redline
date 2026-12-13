@@ -1,13 +1,12 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-docx-redline/main/docs/assets/dsh-docx-redline-hero-en-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-docx-redline/main/docs/assets/dsh-docx-redline-hero-en-light.webp" width="100%" alt="dsh-docx-redline: हिस्सा-दर-हिस्सा SHA-256, 13 संरचना गणनाएँ और पैराग्राफ़-स्तरीय रेडलाइन, पूरी तरह स्थानीय">
-</picture>
+<img src="https://raw.githubusercontent.com/PerryLink/dsh-docx-redline/main/docs/assets/dsh-docx-redline-tool-card-2026-12-13.png" width="100%" alt="dsh-docx-redline का वास्तविक टूल-परिणाम कार्ड: DeepSeek Harness Web UI में doc_inspect कॉल खुला हुआ, उसके इनपुट आर्ग्युमेंट और टूल का वास्तविक आउटपुट">
+
+<sub>वास्तविक स्क्रीनशॉट (2026-12-13, DSH <code>dsh-v0.3.0-rc.1</code>): <code>doc_inspect</code> टूल-परिणाम का Web UI रेंडर — इनपुट में <code>samples/quickstart/input/contract-v1.docx</code> का निरपेक्ष पाथ और आउटपुट में टूल का वास्तविक पैकेज-संरचना सारांश (<code>(3760 B): p=11 tbl=1 hdr=1 ftr=1 fields=1</code>); उसी टर्न में दूसरा वास्तविक <code>doc_inspect</code> कॉल (contract-v2.docx, 3904 B, 12 पैराग्राफ़), <code>doc_change_summary</code> (3 ट्रैक्ड रिवीज़न: 2 इन्सर्शन / 1 डिलीशन) और <code>redline_diff</code> (पैराग्राफ़ अंतर +2 / -1) भी हुआ। सत्र वास्तविक टूल-आउटपुट से बनाए fixture से लोड हुआ, कोई mockup नहीं।</sub>
 
 # dsh-docx-redline
 
-वर्तमान संस्करण `0.2.8`।
+वर्तमान संस्करण `0.2.9`।
 
 **DOCX संरचना जाँचें, हिस्सा-दर-हिस्सा समान राउंडट्रिप सत्यापित करें, और दो संस्करणों का पैराग्राफ़-दर-पैराग्राफ़ अंतर निकालें — पूरी तरह स्थानीय, बिना नेटवर्क।**
 
@@ -331,6 +330,8 @@ node samples/quickstart/run.mjs
 | `samples/quickstart/` | सिंथेटिक अनुबंध v1/v2, रन स्क्रिप्ट और गोल्डन आउटपुट |
 | `scripts/` | lint, स्वीकृति, gate, pack जाँच, नमूना निर्माण और चित्र जनरेटर |
 | `docs/assets/` | hero WebP, संरचना SVG और वास्तविक रन कैप्चर |
+
+README का hero अब **वास्तविक टूल-परिणाम स्क्रीनशॉट** है, `docs/assets/dsh-docx-redline-tool-card-2026-12-13.png`: शामिल `samples/quickstart` नमूने पर टूल का वास्तविक आउटपुट `make-session.mjs` से होस्ट द्वारा सत्यापित v4 सत्र fixture बनाया गया, अलग `DSH_HOME` में DSH v0.3.0-rc.1 Web UI ने उसे रेंडर किया और Playwright से स्क्रीनशॉट लिया गया (2026-12-13; कैप्चर पाइपलाइन: [`00-live/fleet-2026-12-13/assets/toolview-capture/README.md`](https://github.com/PerryLink/deepseek-community-hub/blob/main/00-live/fleet-2026-12-13/assets/toolview-capture/README.md))। पुराने प्रोग्रामेटिक hero, फ़्लो डायग्राम और डेमो चित्र बाहरी लिंक के लिए `docs/assets/` में बने रहते हैं।
 
 हेडर hero और संरचना डायग्राम [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) से बनते हैं (Python + Pillow से hero WebP, संरचना डायग्राम के लिए हाथ से लिखा SVG) और दोबारा चलाए जा सकते हैं; `quickstart.png` `samples/quickstart/expected/console.txt` का 1:1 रेंडर है।
 

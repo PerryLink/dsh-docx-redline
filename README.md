@@ -1,13 +1,12 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-docx-redline/main/docs/assets/dsh-docx-redline-hero-zh-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-docx-redline/main/docs/assets/dsh-docx-redline-hero-zh-light.webp" width="100%" alt="dsh-docx-redline：本地 DOCX 逐部件 SHA-256、13 项结构计数与逐段差异">
-</picture>
+<img src="https://raw.githubusercontent.com/PerryLink/dsh-docx-redline/main/docs/assets/dsh-docx-redline-tool-card-2026-12-13.png" width="100%" alt="dsh-docx-redline 真实工具结果卡片：DeepSeek Harness Web UI 中 doc_inspect 工具调用展开后的输入参数与真实输出">
+
+<sub>真实截图（2026-12-13，DSH <code>dsh-v0.3.0-rc.1</code>）：Web UI 对 <code>doc_inspect</code> 工具结果的真实渲染——输入是 <code>samples/quickstart/input/contract-v1.docx</code> 的绝对路径，输出是工具真实返回的包结构摘要（<code>(3760 B): p=11 tbl=1 hdr=1 ftr=1 fields=1</code>）；同一轮里还真实调用了第二次 <code>doc_inspect</code>（contract-v2.docx，3904 B、12 段）、<code>doc_change_summary</code>（3 处修订：插入 2 / 删除 1）与 <code>redline_diff</code>（两版正文段落差异 +2 / -1）。会话由真实工具输出构造成 fixture，再交给宿主读取与渲染，非示意图。</sub>
 
 # dsh-docx-redline
 
-当前版本 `0.2.8`。
+当前版本 `0.2.9`。
 
 **核对 Word 文档结构、验证逐部件一致往返，并把两版正文改动逐段比出来——全程本地，不联网。**
 
@@ -332,6 +331,8 @@ node samples/quickstart/run.mjs
 | `samples/quickstart/` | 合成合同 v1/v2、运行脚本与金标 |
 | `scripts/` | lint、验收、gate、pack 校验、样例生成与配图脚本 |
 | `docs/assets/` | hero WebP、结构图 SVG 与真实运行截图 |
+
+README 的 hero 已换成**真实工具结果截图** `docs/assets/dsh-docx-redline-tool-card-2026-12-13.png`：工具在 `samples/quickstart` 自带样例上的真实输出经 `make-session.mjs` 构造成宿主校验通过的 v4 会话 fixture，再由隔离 `DSH_HOME` 中的 DSH v0.3.0-rc.1 Web UI 渲染并用 Playwright 截图（2026-12-13；采集管线见 [`00-live/fleet-2026-12-13/assets/toolview-capture/README.md`](https://github.com/PerryLink/deepseek-community-hub/blob/main/00-live/fleet-2026-12-13/assets/toolview-capture/README.md)）。程序生成的旧 hero、流程图与演示图保留在 `docs/assets/` 供外链使用。
 
 开头 hero 与结构图由 [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) 程序化生成（Python + Pillow 出 hero WebP，手写 SVG 出结构图），可重复执行；`quickstart.png` 是 `samples/quickstart/expected/console.txt` 的 1:1 渲染。
 
