@@ -7,6 +7,8 @@
 
 # dsh-docx-redline
 
+Versión actual `0.2.8`.
+
 **Inspecciona la estructura de un DOCX, verifica un roundtrip idéntico parte por parte y compara dos versiones párrafo a párrafo — todo local, sin red.**
 
 Un plugin de inspección de estructura DOCX y diff de texto para DeepSeek Harness: lee paquetes OOXML `.docx` locales, devuelve SHA-256 por parte y 13 recuentos de estructura, y añade verificación de roundtrip, resumen de revisiones, comprobación de relaciones y reemplazo de texto en una sola ejecución cuando hace falta.
