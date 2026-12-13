@@ -145,17 +145,17 @@ Pega este prompt al asistente (traducción al español del prompt de demostraci�
 Revisa la estructura del contrato de ejemplo incluido, compáralo con la versión final y dime qué párrafos cambiaron y cuántas revisiones hay.
 ```
 
-También puedes ejecutarlo tú mismo (ejecución real; la captura viene de este comando):
+También puedes ejecutarlo tú mismo (mockup ilustrativo (salida real renderizada); la captura viene de este comando):
 
 ```sh
 pnpm build && node samples/quickstart/run.mjs
 ```
 
-![Ejecución real del quickstart de dsh-docx-redline](https://raw.githubusercontent.com/PerryLink/dsh-docx-redline/main/docs/assets/quickstart.png)
+![mockup ilustrativo (salida real renderizada) del quickstart de dsh-docx-redline](https://raw.githubusercontent.com/PerryLink/dsh-docx-redline/main/docs/assets/quickstart.png)
 
 *Comando real `node samples/quickstart/run.mjs` sobre los dos DOCX sintéticos incluidos: 6 llamadas a herramientas. La imagen es un render 1:1 de `samples/quickstart/expected/console.txt`; no se reescribió nada.*
 
-![Ejecución real del quickstart de dsh-docx-redline](https://raw.githubusercontent.com/PerryLink/dsh-docx-redline/main/docs/assets/dsh-docx-redline-demo.gif)
+![mockup ilustrativo (salida real renderizada) del quickstart de dsh-docx-redline](https://raw.githubusercontent.com/PerryLink/dsh-docx-redline/main/docs/assets/dsh-docx-redline-demo.gif)
 
 *La versión animada de la misma ejecución.*
 

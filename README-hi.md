@@ -157,7 +157,7 @@ pnpm build && node samples/quickstart/run.mjs
 
 ![dsh-docx-redline quickstart का वास्तविक टर्मिनल रन](https://raw.githubusercontent.com/PerryLink/dsh-docx-redline/main/docs/assets/dsh-docx-redline-demo.gif)
 
-*उसी असली रन का एनिमेटेड संस्करण।*
+*उसी इलस्ट्रेटिव मॉकअप का एनिमेटेड संस्करण।*
 
 fixture उदाहरण: इनपुट [`fixtures/public/python-docx/blk-containing-table.docx`](https://github.com/PerryLink/dsh-docx-redline/blob/main/fixtures/public/python-docx/blk-containing-table.docx) (सार्वजनिक MIT नमूना); कमांड `pnpm test`।
 

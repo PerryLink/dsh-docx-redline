@@ -3,29 +3,33 @@
     "path": "docs/assets/quickstart.png",
     "kind": "quickstart",
     "alt": "dsh-docx-redline quickstart terminal run",
-    "caption": "Real command: node samples/quickstart/run.mjs — 6 tool calls on the two shipped synthetic DOCX files (structure, part-wise roundtrip, tracked revisions, paragraph diff). The image is a 1:1 render of samples/quickstart/expected/console.txt; nothing was re-typed.",
+    "caption": "Illustrative mockup: rendered from command: node samples/quickstart/run.mjs — 6 tool calls on the two shipped synthetic DOCX files (structure, part-wise roundtrip, tracked revisions, paragraph diff). The image is a 1:1 render of samples/quickstart/expected/console.txt; nothing was re-typed.",
     "command": "node samples/quickstart/run.mjs",
     "run_at": "2026-11-02T20:35:39+08:00",
     "output_sha256": "fcc7374dcee0befc23a1b8a16b7a3cdb9aad11d41c02ef42e1dce77201728ac2",
     "log_sha256": "8d00736e6eac7752e522f1c7b035208bb42411772cbc0ad398ccfa90921e4fda",
-    "render": "scripts/render-capture.py samples/quickstart/expected/console.txt docs/assets/quickstart.png (CJK-capable font via RENDER_CAPTURE_FONT)"
+    "render": "scripts/render-capture.py samples/quickstart/expected/console.txt docs/assets/quickstart.png (CJK-capable font via RENDER_CAPTURE_FONT)",
+    "illustrative": true
   },
   {
     "path": "docs/assets/dsh-docx-redline-capability.png",
     "kind": "capability",
     "alt": "dsh-docx-redline real test run",
-    "caption": "Real command: node --test test/change-summary.test.mjs — 2 tests passed, 0 failed (tracked insertions/deletions and per-author totals). Run 2026-11-01; the image is rendered from the captured terminal output."
+    "caption": "Illustrative mockup: rendered from command: node --test test/change-summary.test.mjs — 2 tests passed, 0 failed (tracked insertions/deletions and per-author totals). Run 2026-11-01; the image is rendered from the captured terminal output.",
+    "illustrative": true
   },
   {
     "path": "docs/assets/dsh-docx-redline-flow.svg",
     "kind": "flow",
     "alt": "dsh-docx-redline flow diagram",
-    "caption": "Pipeline diagram, schematic not test evidence."
+    "caption": "Illustrative mockup: Pipeline diagram, schematic not test evidence.",
+    "illustrative": true
   },
   {
     "path": "docs/assets/dsh-docx-redline-capability2.png",
     "kind": "capability",
     "alt": "dsh-docx-redline second capability run",
-    "caption": "Real command: node --test test/relationships.test.mjs — 4 tests passed, 0 failed (OOXML package relationship integrity: unresolved r:id and missing target parts.) Run 2026-11-01; rendered from the captured terminal output."
+    "caption": "Illustrative mockup: rendered from command: node --test test/relationships.test.mjs — 4 tests passed, 0 failed (OOXML package relationship integrity: unresolved r:id and missing target parts.) Run 2026-11-01; rendered from the captured terminal output.",
+    "illustrative": true
   }
 ]

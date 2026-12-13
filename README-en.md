@@ -7,7 +7,7 @@
 
 # dsh-docx-redline
 
-Current version `0.2.6`.
+Current version `0.2.7`.
 
 **Inspect DOCX structure, verify a part-wise identical roundtrip, and diff two versions paragraph by paragraph — entirely local, no network.**
 
@@ -153,11 +153,13 @@ You can also run it yourself (a real run; the screenshot comes from this command
 pnpm build && node samples/quickstart/run.mjs
 ```
 
-![dsh-docx-redline quickstart real terminal run](https://raw.githubusercontent.com/PerryLink/dsh-docx-redline/main/docs/assets/quickstart.png)
+![dsh-docx-redline quickstart illustrative terminal-output render](https://raw.githubusercontent.com/PerryLink/dsh-docx-redline/main/docs/assets/quickstart.png)
 
 *Real command `node samples/quickstart/run.mjs` on the two shipped synthetic DOCX files: 6 tool calls. The image is a 1:1 render of `samples/quickstart/expected/console.txt`; nothing was re-typed.*
 
-![dsh-docx-redline quickstart real terminal run](https://raw.githubusercontent.com/PerryLink/dsh-docx-redline/main/docs/assets/dsh-docx-redline-demo.gif)
+![dsh-docx-redline quickstart illustrative terminal-output render](https://raw.githubusercontent.com/PerryLink/dsh-docx-redline/main/docs/assets/dsh-docx-redline-demo.gif)
+
+*Illustrative mockup — frames rendered from the real command output; not a screenshot.*
 
 *The animated version of the same run.*
 

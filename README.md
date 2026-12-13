@@ -7,7 +7,7 @@
 
 # dsh-docx-redline
 
-当前版本 `0.2.6`。
+当前版本 `0.2.7`。
 
 **核对 Word 文档结构、验证逐部件一致往返，并把两版正文改动逐段比出来——全程本地，不联网。**
 
@@ -160,7 +160,7 @@ pnpm build && node samples/quickstart/run.mjs
 
 ![dsh-docx-redline quickstart 真实运行输出](https://raw.githubusercontent.com/PerryLink/dsh-docx-redline/main/docs/assets/dsh-docx-redline-demo.gif)
 
-*同一段真实运行的动图版本。*
+*同一段命令输出的示意动图版本（Illustrative mockup）。*
 
 fixture 示例：输入 [`fixtures/public/python-docx/blk-containing-table.docx`](https://github.com/PerryLink/dsh-docx-redline/blob/main/fixtures/public/python-docx/blk-containing-table.docx)（MIT 许可公开样本）；命令 `pnpm test`。
 
