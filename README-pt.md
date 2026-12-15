@@ -6,7 +6,7 @@
 
 # dsh-docx-redline
 
-Versão atual `0.2.9`.
+Versão atual `0.2.10`.
 
 **Inspecione a estrutura de um DOCX, verifique um roundtrip idêntico parte por parte e compare duas versões parágrafo a parágrafo — tudo local, sem rede.**
 
