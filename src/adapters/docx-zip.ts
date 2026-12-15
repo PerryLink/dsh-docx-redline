@@ -26,6 +26,17 @@ const parser = new XMLParser({
   allowBooleanAttributes: false,
 })
 
+// paragraphTexts needs document order: fast-xml-parser's normal mode merges
+// repeated <w:t> elements and loses where <w:tab>/<w:br> sat between them.
+const orderedParser = new XMLParser({
+  preserveOrder: true,
+  ignoreAttributes: true,
+  removeNSPrefix: true,
+  parseTagValue: false,
+  trimValues: false,
+  processEntities: false,
+})
+
 /**
  * The single unzip entry point for this adapter.
  *
@@ -197,34 +208,52 @@ export function paragraphTexts(buffer: Buffer): string[] {
   const raw = safeUnzip(buffer)
   const document = raw['word/document.xml']
   if (!document) throw new DocxError('E_DOC_UNREADABLE', 'missing word/document.xml')
-  const root = parseXml(Buffer.from(document).toString('utf8'))
+  let root: unknown
+  try {
+    root = orderedParser.parse(Buffer.from(document).toString('utf8'))
+  } catch {
+    throw new DocxError('E_DOC_UNREADABLE', 'part XML is not parseable')
+  }
   const out: string[] = []
-  const collect = (value: unknown): string => {
-    if (Array.isArray(value)) return value.map(collect).join('')
-    if (value === null || value === undefined) return ''
-    if (typeof value !== 'object') return String(value)
-    const object = value as Record<string, unknown>
+  const collectText = (nodes: unknown): string => {
+    if (!Array.isArray(nodes)) return ''
     let text = ''
-    if (object.t !== undefined) text += collect(object.t)
-    if (object['#text'] !== undefined) text += String(object['#text'])
-    for (const [key, child] of Object.entries(object)) {
-      // Attribute values (w:val, w:id, r:id, w:instr, ...) are metadata, not document text.
-      // Paragraph/run properties carry no readable text either; skipping both keeps
-      // paragraph-level diff output equal to what a reader sees in Word.
-      if (key === 't' || key === '#text' || key.startsWith('@_')) continue
-      if (key === 'pPr' || key === 'rPr') continue
-      // Tracked deletions are no longer part of the current text.
-      if (key === 'del') continue
-      text += collect(child)
+    for (const node of nodes) {
+      if (node !== null && typeof node === 'object' && '#text' in (node as Record<string, unknown>)) {
+        text += String((node as Record<string, unknown>)['#text'])
+      } else {
+        text += collectText((node as Record<string, unknown[]> | undefined)?.t ?? node)
+      }
+    }
+    return text
+  }
+  const render = (nodes: unknown): string => {
+    if (!Array.isArray(nodes)) return ''
+    let text = ''
+    for (const node of nodes) {
+      if (node === null || typeof node !== 'object') continue
+      const object = node as Record<string, unknown>
+      if (object['#text'] !== undefined) { text += String(object['#text']); continue }
+      for (const [key, child] of Object.entries(object)) {
+        // Properties and tracked deletions are not current body text.
+        if (key === 'pPr' || key === 'rPr' || key === 'del' || key === 'moveFrom') continue
+        if (key === 'instrText' || key === 'delText') continue
+        if (key === 'tab') { text += '\t'; continue }
+        if (key === 'br') { text += '\n'; continue }
+        if (key === 't') { text += collectText(child); continue }
+        text += render(child)
+      }
     }
     return text
   }
   const visit = (value: unknown): void => {
-    if (Array.isArray(value)) { for (const item of value) visit(item); return }
-    const object = asObject(value)
-    if (!object) return
-    if (object.p !== undefined) for (const paragraph of asArray(object.p)) out.push(collect(paragraph).trim())
-    for (const [key, child] of Object.entries(object)) if (key !== 'p') visit(child)
+    if (!Array.isArray(value)) return
+    for (const node of value) {
+      if (node === null || typeof node !== 'object') continue
+      const object = node as Record<string, unknown>
+      if (object.p !== undefined) out.push(render(object.p).trim())
+      for (const [key, child] of Object.entries(object)) if (key !== 'p') visit(child)
+    }
   }
   visit(root)
   return out

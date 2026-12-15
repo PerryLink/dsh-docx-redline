@@ -62,6 +62,12 @@ test('inspectDocx counts six structure families', () => {
   assert.equal(result.parts.length, 9)
 })
 
+test('paragraphTexts excludes field instruction text', () => {
+  const fieldDoc = `<?xml version="1.0"?><w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><w:body><w:p><w:r><w:t>Before</w:t></w:r><w:r><w:instrText> PAGE </w:instrText></w:r><w:r><w:t>After</w:t></w:r></w:p></w:body></w:document>`
+  const texts = paragraphTexts(makeDocx({ 'word/document.xml': strToU8(fieldDoc) }))
+  assert.deepEqual(texts, ['BeforeAfter'])
+})
+
 test('inspectDocx rejects non-DOCX and missing document.xml', () => {
   assert.throws(() => inspectDocx(Buffer.alloc(0)), /E_DOC_FILE_UNREADABLE/)
   assert.throws(() => inspectDocx(Buffer.from('not a zip')), /E_DOC_UNREADABLE/)
@@ -142,4 +148,9 @@ test('doc_replace_text limited OOXML write', async () => {
     assert.ok(texts.some((text) => text.includes('Beta')))
     assert.equal(texts.some((text) => text.includes('Alpha')), false)
   } finally { await rm(dir, { recursive: true, force: true }) }
+})
+
+test('paragraphTexts keeps tabs and explicit line breaks in document order', () => {
+  const doc = `<?xml version="1.0"?><w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><w:body><w:p><w:r><w:t>Before</w:t><w:tab/><w:t>After</w:t><w:br/><w:t>Next</w:t></w:r></w:p><w:p><w:del><w:r><w:delText>Gone</w:delText></w:r></w:del><w:r><w:t>Keep</w:t></w:r></w:p></w:body></w:document>`
+  assert.deepEqual(paragraphTexts(makeDocx({ 'word/document.xml': strToU8(doc) })), ['Before\tAfter\nNext', 'Keep'])
 })
