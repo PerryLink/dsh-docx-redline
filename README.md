@@ -17,7 +17,7 @@
 1. 在 DSH 工作区安装并启用插件：
 
 ```bash
-pnpm add dsh-docx-redline
+dsh plugin add dsh-docx-redline
 ```
 
 2. 运行内置快速开始脚本验证本地构建与样例流程：

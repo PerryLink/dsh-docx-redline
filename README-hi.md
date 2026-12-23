@@ -17,7 +17,7 @@ DeepSeek Harness (DSH) के लिए ऑडिट योग्य स्थ�
 1. अपने DSH वर्कस्पेस में प्लगइन इंस्टॉल करें:
 
 ```bash
-pnpm add dsh-docx-redline
+dsh plugin add dsh-docx-redline
 ```
 
 2. बंडल किया गया क्विकस्टार्ट नमूना बिल्ड करें और चलाएँ:

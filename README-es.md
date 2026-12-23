@@ -17,7 +17,7 @@ Inspección estructural OOXML (`.docx`) sin conexión, comparación redline por 
 1. Instala el complemento en tu espacio de trabajo DSH:
 
 ```bash
-pnpm add dsh-docx-redline
+dsh plugin add dsh-docx-redline
 ```
 
 2. Compila y ejecuta el ejemplo de inicio rápido incluido:

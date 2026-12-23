@@ -17,7 +17,7 @@ Offline OOXML (`.docx`) structural inspection, paragraph redline diffing, single
 1. Install the plugin in your DSH workspace:
 
 ```bash
-pnpm add dsh-docx-redline
+dsh plugin add dsh-docx-redline
 ```
 
 2. Build and run the bundled quickstart sample:
