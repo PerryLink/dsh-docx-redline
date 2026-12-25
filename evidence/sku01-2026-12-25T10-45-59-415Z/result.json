@@ -1,0 +1,163 @@
+{
+  "run_id": "sku01-2026-12-25T10-45-59-415Z",
+  "timestamp": "2026-12-25T10:46:02.411Z",
+  "scope": "SKU-01-S1",
+  "status": "partial",
+  "counted": false,
+  "note": "synthetic only; user-approved public/synthetic demo; 0 real DOCX pairs",
+  "samples": [
+    {
+      "name": "sample-0",
+      "sha256": "ba8bf7c36127051b7cbec23843ec8ce8605a70fc8f836c56a7d9f31e354b3e30",
+      "parts": 9
+    },
+    {
+      "name": "sample-1",
+      "sha256": "6a2a736032576752738c9a0f22d558b0d93c3c8f4653027e61dc1fa0b6b4bc5c",
+      "parts": 9
+    },
+    {
+      "name": "sample-2",
+      "sha256": "11225979987f638b4751e72b72a25e263d54b61da5ecf0d830a38af2ee456e38",
+      "parts": 9
+    },
+    {
+      "name": "sample-3",
+      "sha256": "5b1fdedcef5ded724d82a9fa9e9a2eae56a3fb20852811cb99b9a4d54fcecae6",
+      "parts": 9
+    },
+    {
+      "name": "sample-4",
+      "sha256": "1a0caa67420bad067b4d41152733d2191fd2605965234645449204b9030466fc",
+      "parts": 9
+    },
+    {
+      "name": "sample-5",
+      "sha256": "6a2a736032576752738c9a0f22d558b0d93c3c8f4653027e61dc1fa0b6b4bc5c",
+      "parts": 9
+    },
+    {
+      "name": "sample-6",
+      "sha256": "000d6921c6b8281a9fcc163ffac975d0c728182f999bc3bed3ee3efb3e17d139",
+      "parts": 9
+    },
+    {
+      "name": "sample-7",
+      "sha256": "05895e4878dcf4f198bc08ee5abdb0b9eb9176ab591e0f6698ee6a58a040ad7f",
+      "parts": 9
+    },
+    {
+      "name": "sample-8",
+      "sha256": "1a0caa67420bad067b4d41152733d2191fd2605965234645449204b9030466fc",
+      "parts": 9
+    },
+    {
+      "name": "sample-9",
+      "sha256": "1dfc8eeecc63390f506603f04959dfd7beb1b5c401d33f0620e9959267cc1351",
+      "parts": 9
+    },
+    {
+      "name": "sample-10",
+      "sha256": "11225979987f638b4751e72b72a25e263d54b61da5ecf0d830a38af2ee456e38",
+      "parts": 9
+    },
+    {
+      "name": "sample-11",
+      "sha256": "05895e4878dcf4f198bc08ee5abdb0b9eb9176ab591e0f6698ee6a58a040ad7f",
+      "parts": 9
+    },
+    {
+      "name": "sample-12",
+      "sha256": "ba8bf7c36127051b7cbec23843ec8ce8605a70fc8f836c56a7d9f31e354b3e30",
+      "parts": 9
+    },
+    {
+      "name": "sample-13",
+      "sha256": "6a2a736032576752738c9a0f22d558b0d93c3c8f4653027e61dc1fa0b6b4bc5c",
+      "parts": 9
+    },
+    {
+      "name": "sample-14",
+      "sha256": "11225979987f638b4751e72b72a25e263d54b61da5ecf0d830a38af2ee456e38",
+      "parts": 9
+    },
+    {
+      "name": "sample-15",
+      "sha256": "5b1fdedcef5ded724d82a9fa9e9a2eae56a3fb20852811cb99b9a4d54fcecae6",
+      "parts": 9
+    },
+    {
+      "name": "sample-16",
+      "sha256": "1a0caa67420bad067b4d41152733d2191fd2605965234645449204b9030466fc",
+      "parts": 9
+    },
+    {
+      "name": "sample-17",
+      "sha256": "6a2a736032576752738c9a0f22d558b0d93c3c8f4653027e61dc1fa0b6b4bc5c",
+      "parts": 9
+    },
+    {
+      "name": "sample-18",
+      "sha256": "000d6921c6b8281a9fcc163ffac975d0c728182f999bc3bed3ee3efb3e17d139",
+      "parts": 9
+    },
+    {
+      "name": "sample-19",
+      "sha256": "05895e4878dcf4f198bc08ee5abdb0b9eb9176ab591e0f6698ee6a58a040ad7f",
+      "parts": 9
+    }
+  ],
+  "metrics": [
+    {
+      "req_id": "SKU-01-A01",
+      "metric": "无改动往返通过率（20 合成）",
+      "threshold": "100%",
+      "actual": 1,
+      "pass": true,
+      "counted": false
+    },
+    {
+      "req_id": "SKU-01-A02",
+      "metric": "结构覆盖（6 类）",
+      "threshold": "6/6",
+      "actual": 6,
+      "pass": true,
+      "counted": false
+    },
+    {
+      "req_id": "SKU-01-A03",
+      "metric": "畸形拒绝率（5 份）",
+      "threshold": "100%",
+      "actual": 1,
+      "pass": true,
+      "counted": false
+    },
+    {
+      "req_id": "SKU-01-A04",
+      "metric": "修订统计（w:ins/w:del）",
+      "threshold": "2/1",
+      "actual": "2/1",
+      "pass": true,
+      "counted": false
+    },
+    {
+      "req_id": "SKU-01-A05",
+      "metric": "OOXML 关系完整性",
+      "threshold": "0 issues",
+      "actual": 0,
+      "pass": true,
+      "counted": false
+    },
+    {
+      "req_id": "PS1-QS01",
+      "metric": "quickstart 样例与金标一致",
+      "threshold": "1/1",
+      "actual": 1,
+      "pass": true,
+      "evidence_sha256": "1271d470260bec05ea4e2bf2916fb07305e9e4b540ebf65af17a9c9924dcda30",
+      "source": "synthetic/quickstart",
+      "counted": true
+    }
+  ],
+  "pass": true
+}
