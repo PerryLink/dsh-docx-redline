@@ -79,7 +79,7 @@ Veja [docs/configuration.md](docs/configuration.md) para todas as configuraçõe
 ## Compatibilidade
 
 <!-- automd:compat -->
-Node >=24.9.0 <25 | DSH >=0.3.0-rc.4 <0.4.0-0 | License: Apache-2.0
+Node >=24.9.0 <25 | DSH >=0.3.0-rc.4 <0.5.0-0 | License: Apache-2.0
 <!-- /automd:compat -->
 
 <!-- automd:npm-downloads -->
