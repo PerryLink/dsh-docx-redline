@@ -10,10 +10,12 @@
       "types": "./lib/plugin/index.d.ts",
       "default": "./lib/plugin/index.js"
     },
+    "./ooxml-track-patcher": "./src/ooxml-track-patcher.mjs",
     "./locale/*.json": "./locale/*.json"
   },
   "files": [
     "lib",
+    "src/ooxml-track-patcher.mjs",
     "cordis.patch.yml",
     "README.md",
     "LICENSE",
