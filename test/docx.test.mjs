@@ -106,7 +106,7 @@ test('path allowlist and unknown doc fail closed', async () => {
     const tools = createTools({ table, baseDir: path.join(dir, 'store'), inputRoots: [dir] })
     const inspect = tools.find((tool) => tool.name === 'doc_inspect')
     const roundtrip = tools.find((tool) => tool.name === 'doc_roundtrip')
-    await assert.rejects(() => inspect.execute({ path: '/etc/hosts' }, { callId: 'c' }), /E_DOC_PATH_NOT_ALLOWED/)
+    await assert.rejects(() => inspect.execute({ path: process.platform === 'win32' ? 'C:\\Windows\\System32\\drivers\\etc\\hosts' : '/etc/hosts' }, { callId: 'c' }), /E_DOC_PATH_NOT_ALLOWED/)
     await assert.rejects(() => roundtrip.execute({ doc_id: 'missing' }, { callId: 'c' }), /E_DOC_DOC_NOT_FOUND/)
   } finally {
     await rm(dir, { recursive: true, force: true })

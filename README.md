@@ -17,7 +17,7 @@
 1. 在 DSH 工作区安装并启用插件：
 
 ```bash
-dsh plugin add dsh-docx-redline
+dsh plugin --profile <name> add dsh-docx-redline
 ```
 
 2. 运行内置快速开始脚本验证本地构建与样例流程：
@@ -26,7 +26,7 @@ dsh plugin add dsh-docx-redline
 pnpm build && node samples/quickstart/run.mjs
 ```
 
-3. 在对话或脚本中调用 `doc_inspect` 注册待检 `.docx` 文件，随后按需执行 `doc_roundtrip`、`redline_diff`、`doc_replace_text`、`doc_change_summary` 或 `doc_relationship_check`。
+3. 装完后第一句试试：`用 doc_inspect 检查 ./contract-v1.docx，再和 ./contract-v2.docx 做一次 redline_diff 段落红线对比`。随后可按需调用 `doc_roundtrip`、`doc_replace_text`、`doc_change_summary` 或 `doc_relationship_check`。
 
 ![dsh-docx-redline 快速上手示例](docs/assets/quickstart.png)
 

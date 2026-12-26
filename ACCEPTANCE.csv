@@ -1,7 +1,7 @@
 req_id,metric,threshold,actual,script,evidence_sha256,pass,source,counted
-SKU-01-A01,无改动往返通过率（20 合成）,100%,1,scripts/acceptance.mjs,b0dd971c837c3b0e8111e9b90debd16a491e2b97a442255f37969c40bfd517d3,true,public/synthetic,false
-SKU-01-A02,结构覆盖（6 类）,6/6,6,scripts/acceptance.mjs,b0dd971c837c3b0e8111e9b90debd16a491e2b97a442255f37969c40bfd517d3,true,public/synthetic,false
-SKU-01-A03,畸形拒绝率（5 份）,100%,1,scripts/acceptance.mjs,b0dd971c837c3b0e8111e9b90debd16a491e2b97a442255f37969c40bfd517d3,true,public/synthetic,false
-SKU-01-A04,修订统计（w:ins/w:del）,2/1,2/1,scripts/acceptance.mjs,b0dd971c837c3b0e8111e9b90debd16a491e2b97a442255f37969c40bfd517d3,true,public/synthetic,false
-SKU-01-A05,OOXML 关系完整性,0 issues,0,scripts/acceptance.mjs,b0dd971c837c3b0e8111e9b90debd16a491e2b97a442255f37969c40bfd517d3,true,public/synthetic,false
-PS1-QS01,quickstart 样例与金标一致,1/1,1,scripts/acceptance.mjs,1271d470260bec05ea4e2bf2916fb07305e9e4b540ebf65af17a9c9924dcda30,true,synthetic/quickstart,true
+SKU-01-A01,无改动往返通过率（20 合成）,100%,1,scripts/acceptance.mjs,6ccc1f2de501ff3d41e89002d47b40f9425de4d71f4d4cc556b4c53d8868fdcf,true,public/synthetic,false
+SKU-01-A02,结构覆盖（6 类）,6/6,6,scripts/acceptance.mjs,6ccc1f2de501ff3d41e89002d47b40f9425de4d71f4d4cc556b4c53d8868fdcf,true,public/synthetic,false
+SKU-01-A03,畸形拒绝率（5 份）,100%,1,scripts/acceptance.mjs,6ccc1f2de501ff3d41e89002d47b40f9425de4d71f4d4cc556b4c53d8868fdcf,true,public/synthetic,false
+SKU-01-A04,修订统计（w:ins/w:del）,2/1,2/1,scripts/acceptance.mjs,6ccc1f2de501ff3d41e89002d47b40f9425de4d71f4d4cc556b4c53d8868fdcf,true,public/synthetic,false
+SKU-01-A05,OOXML 关系完整性,0 issues,0,scripts/acceptance.mjs,6ccc1f2de501ff3d41e89002d47b40f9425de4d71f4d4cc556b4c53d8868fdcf,true,public/synthetic,false
+PS1-QS01,quickstart 样例与金标一致,1/1,1,scripts/acceptance.mjs,daa53b0e95ec783a882f1d9ce0f9a4b1aa57d6ea0c34ffe58111545ca52729a5,true,synthetic/quickstart,true

@@ -17,7 +17,7 @@ Inspeção estrutural OOXML (`.docx`) offline, comparação redline por parágra
 1. Instale o plugin no seu workspace DSH:
 
 ```bash
-dsh plugin add dsh-docx-redline
+dsh plugin --profile <name> add dsh-docx-redline
 ```
 
 2. Compile e execute a amostra de início rápido incluída:

@@ -17,7 +17,7 @@ Offline OOXML (`.docx`) structural inspection, paragraph redline diffing, single
 1. Install the plugin in your DSH workspace:
 
 ```bash
-dsh plugin add dsh-docx-redline
+dsh plugin --profile <name> add dsh-docx-redline
 ```
 
 2. Build and run the bundled quickstart sample:
@@ -26,7 +26,7 @@ dsh plugin add dsh-docx-redline
 pnpm build && node samples/quickstart/run.mjs
 ```
 
-3. Call `doc_inspect` to register a `.docx` file, then run `doc_roundtrip`, `redline_diff`, `doc_replace_text`, `doc_change_summary`, or `doc_relationship_check` as needed.
+3. Try a first prompt in chat: `Inspect ./contract-v1.docx with doc_inspect and run redline_diff against ./contract-v2.docx`. Then use `doc_roundtrip`, `doc_replace_text`, `doc_change_summary`, or `doc_relationship_check` as needed.
 
 ![dsh-docx-redline quickstart example](docs/assets/quickstart.png)
 
