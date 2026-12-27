@@ -30,6 +30,11 @@ pnpm build && node samples/quickstart/run.mjs
 
 ![dsh-docx-redline 快速上手示例](docs/assets/quickstart.png)
 
+
+### 从 DSH Desktop 市场安装
+
+所有 PerryLink 插件均可在 DSH Desktop 内置市场中浏览：**市场 → 来源 → 添加来源 → 粘贴** `https://perrylink-dsh-catalog.perrylink.workers.dev/catalog-source.json` **→ 选中**。安装仍需通过市场的 npm 身份校验与你的确认。
+
 ## 核心能力
 
 - **部件级巡检与内容寻址去重**：`doc_inspect` 对 `.docx` 内每个 ZIP 部件计算 SHA-256 哈希并统计 13 项结构指标，按整包 SHA-256 自动去重存档至本地 `originals/`。
@@ -79,7 +84,7 @@ pnpm build && node samples/quickstart/run.mjs
 ## 兼容性
 
 <!-- automd:compat -->
-Node >=24.9.0 <25 | DSH >=0.4.0-alpha.1 <0.5.0-0 | License: Apache-2.0
+Node >=24.9.0 <25 | DSH >=0.4.0-rc.1 <0.5.0-0 | License: Apache-2.0
 <!-- /automd:compat -->
 
 <!-- automd:npm-downloads -->
