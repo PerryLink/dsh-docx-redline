@@ -89,7 +89,7 @@ function structureOut() {
 export function createTools(deps: ToolDeps) {
   const inspect = defineTool({
     name: 'doc_inspect',
-    description: 'Inspect a local DOCX structure: parts and SHA-256, paragraphs, tables, headers/footers, footnotes, comments, fields, bookmarks, numbering, sections and styles. Read-only after storing the original locally.',
+    description: 'Inspect a local DOCX structure: parts and SHA-256, paragraphs, tables, headers/footers, footnotes, comments, fields, bookmarks, numbering, sections and styles. Read-only after storing the…',
     parameters: {
       path: { type: 'string', required: true, description: 'Local .docx path under the configured input roots' },
       entity_id: { type: 'string', description: 'Optional logical entity; default "default"' },
@@ -249,6 +249,7 @@ export function createTools(deps: ToolDeps) {
       },
       render: (_a, v) => text(`diff +${v.added} -${v.removed}`),
     },
+    isConcurrencySafe: () => true,
     async execute(args) {
       const base = deps.table.get(args.base_doc_id)
       const target = deps.table.get(args.target_doc_id)
@@ -272,7 +273,7 @@ export function createTools(deps: ToolDeps) {
 
   const replaceText = defineTool({
     name: 'doc_replace_text',
-    description: 'Replace one exact text run in word/document.xml and write a new DOCX. Limited OOXML write: does not preserve/alter comments or fields beyond the matched text; fail-closed unless exactly one match. Local R1 write.',
+    description: 'Replace one exact text run in word/document.xml and write a new DOCX. Limited OOXML write: does not preserve/alter comments or fields beyond the matched text; fail-closed unless exactly one…',
     parameters: { doc_id: { type: 'string', required: true }, find: { type: 'string', required: true }, replace: { type: 'string', required: true }, output_name: { type: 'string' } },
     output: { schema: { type: 'object', additionalProperties: false, properties: { path: { type: 'string', required: true }, sha256: { type: 'string', required: true }, replacements: { type: 'number', required: true } } }, render: (_a, v) => text(`replaced 1 run -> ${v.path}`) },
     async execute(args) {
@@ -293,6 +294,7 @@ export function createTools(deps: ToolDeps) {
     description: 'Count tracked revisions in a local DOCX (OOXML WML w:ins / w:del and their authors). Read-only; it does not accept or reject changes.',
     parameters: { path: { type: 'string', required: true, description: 'Local .docx path under the configured input roots' } },
     output: { schema: { type: 'object', additionalProperties: false, properties: { insertions: { type: 'number', required: true }, deletions: { type: 'number', required: true }, total: { type: 'number', required: true }, authors: { type: 'json', required: true } } }, render: (_a, v) => text(`revisions ${v.total} (ins ${v.insertions} / del ${v.deletions})`) },
+    isConcurrencySafe: () => true,
     async execute(args) {
       const resolved = await resolveAllowedPath(args.path, deps.inputRoots)
       const buffer = await readFile(resolved)
@@ -305,6 +307,7 @@ export function createTools(deps: ToolDeps) {
     description: 'Check OOXML package relationships: every r:id/r:embed in document.xml is declared in document.xml.rels, and every internal target part exists. Read-only; no repair.',
     parameters: { path: { type: 'string', required: true, description: 'Local .docx path under the configured input roots' } },
     output: { schema: { type: 'object', additionalProperties: false, properties: { relationships: { type: 'number', required: true }, referenced: { type: 'number', required: true }, external: { type: 'number', required: true }, issues: { type: 'array', required: true, items: { type: 'object', additionalProperties: false, properties: { code: { type: 'string', required: true }, detail: { type: 'string', required: true } } } } } }, render: (_a, v) => text(`relationships ${v.relationships}, issues ${v.issues.length}`) },
+    isConcurrencySafe: () => true,
     async execute(args) {
       const resolved = await resolveAllowedPath(args.path, deps.inputRoots)
       return relationshipCheck(await readFile(resolved))
