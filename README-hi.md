@@ -2,7 +2,7 @@
 
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE) [![DSH plugin](https://img.shields.io/badge/dsh--plugin-✅-green)](https://github.com/topics/dsh-plugin)
 
-[中文](README.md) | [English](README-en.md) | [Español](README-es.md) | [Português](README-pt.md) | हिन्दी
+[简体中文](README.md) · [繁體中文](README-zh-TW.md) · [English](README-en.md) · [日本語](README-ja.md) · [한국어](README-ko.md) · [हिन्दी](README-hi.md) · [Español](README-es.md) · [Português](README-pt.md) · [Français](README-fr.md) · [Deutsch](README-de.md) · [Русский](README-ru.md)
 
 DeepSeek Harness (DSH) के लिए ऑडिट योग्य स्थानीय हैश साक्ष्य के साथ ऑफ़लाइन OOXML (`.docx`) संरचनात्मक निरीक्षण, पैराग्राफ़ रेडलाइन डिफ़िंग, सिंगल-रन सटीक पाठ प्रतिस्थापन और संबंध अखंडता जांच।
 

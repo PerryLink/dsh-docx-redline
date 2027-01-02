@@ -1,6 +1,7 @@
 {
   "meta": {
     "title": "DOCX 检查与文本差异",
-    "description": "核对 Word 文档结构、验证逐部件一致往返，并把两版正文改动逐段比出来——全程本地，不联网。"
+    "description": "核对 Word 文档结构、验证逐部件一致往返，并把两版正文改动逐段比出来——全程本地，不联网。",
+    "detail": "docs/MARKET-zh.md"
   }
 }
